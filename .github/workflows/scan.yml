@@ -1,0 +1,28 @@
+name: Quet tin tuyen dung
+
+on:
+  schedule:
+    - cron: "0 1,5,10 * * *"   # 8:00, 12:00, 17:00 gio Ha Noi
+  workflow_dispatch: {}         # nut "Run workflow" = quet ngay
+
+permissions:
+  contents: write
+
+concurrency: scan
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Quet cac trang tuyen dung
+        run: python3 watch.py
+        env:
+          EJW_CLOUD: "1"
+      - name: Luu ket qua
+        run: |
+          git config user.name "may-quet"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json jobs.json
+          git commit -m "Cap nhat tin $(date -u +%F_%H%M)" || exit 0
+          git push
