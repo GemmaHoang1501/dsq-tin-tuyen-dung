@@ -222,44 +222,387 @@
     "baseline": true
    }
   },
-  "gnews-en": {}
+  "gnews-en": {},
+  "uni-sis": {},
+  "uni-vnu": {
+   "https://vnu.edu.vn/trung-tam-du-bao-va-phat-trien-nguon-nhan-luc-dhqghn-tuyen-dung-vien-chuc-nam-2025-post38746.html": {
+    "title": "Trung tâm Dự báo và Phát triển nguồn nhân lực, ĐHQGHN tuyển dụng viên chức năm 2025",
+    "url": "https://vnu.edu.vn/trung-tam-du-bao-va-phat-trien-nguon-nhan-luc-dhqghn-tuyen-dung-vien-chuc-nam-2025-post38746.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/trung-tam-khao-thi-dhqghn-tuyen-dung-lao-dong-hop-dong-dot-i-nam-2024-post35152.html": {
+    "title": "Trung Tâm Khảo thí ĐHQGHN tuyển dụng lao động hợp đồng đợt I năm 2024",
+    "url": "https://vnu.edu.vn/trung-tam-khao-thi-dhqghn-tuyen-dung-lao-dong-hop-dong-dot-i-nam-2024-post35152.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/truong-quan-tri-va-kinh-doanh-dhqghn-thong-bao-tuyen-dung-vien-chuc-nam-2024-post35150.html": {
+    "title": "Trường Quản trị và Kinh doanh, ĐHQGHN thông báo tuyển dụng viên chức năm 2024",
+    "url": "https://vnu.edu.vn/truong-quan-tri-va-kinh-doanh-dhqghn-thong-bao-tuyen-dung-vien-chuc-nam-2024-post35150.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/so-thong-tin-va-truyen-thong-cua-tinh-quang-ninh-tuyen-dung-02-vi-tri-cong-chuc-ve-cong-nghe-thong-tin-post35111.html": {
+    "title": "Sở Thông tin và Truyền thông của tỉnh Quảng Ninh tuyển dụng 02 vị trí công chức về Công nghệ Thông tin",
+    "url": "https://vnu.edu.vn/so-thong-tin-va-truyen-thong-cua-tinh-quang-ninh-tuyen-dung-02-vi-tri-cong-chuc-ve-cong-nghe-thong-tin-post35111.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/nam-2024-uy-ban-nhan-dan-tinh-quang-ninh-tuyen-dung-cong-chuc-nhieu-vi-tri-post35109.html": {
+    "title": "Năm 2024, Ủy ban Nhân dân tỉnh Quảng Ninh tuyển dụng công chức nhiều vị trí",
+    "url": "https://vnu.edu.vn/nam-2024-uy-ban-nhan-dan-tinh-quang-ninh-tuyen-dung-cong-chuc-nhieu-vi-tri-post35109.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/truong-quoc-te-dhqghn-tuyen-dung-nhieu-giang-vien-post34962.html": {
+    "title": "Trường Quốc tế, ĐHQGHN tuyển dụng nhiều giảng viên",
+    "url": "https://vnu.edu.vn/truong-quoc-te-dhqghn-tuyen-dung-nhieu-giang-vien-post34962.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/khoa-cac-khoa-hoc-lien-nganh-tuyen-dung-vien-chuc-nam-2023-post34043.html": {
+    "title": "Khoa Các khoa học liên ngành tuyển dụng viên chức năm 2023",
+    "url": "https://vnu.edu.vn/khoa-cac-khoa-hoc-lien-nganh-tuyen-dung-vien-chuc-nam-2023-post34043.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/vien-tai-nguyen-va-moi-truong-tuyen-dung-vien-chuc-nam-2022-post31263.html": {
+    "title": "Viện Tài nguyên và Môi trường tuyển dụng viên chức năm 2022",
+    "url": "https://vnu.edu.vn/vien-tai-nguyen-va-moi-truong-tuyen-dung-vien-chuc-nam-2022-post31263.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/truong-dh-viet-nhat-dhqghn-tuyen-dung-giang-vien-post30557.html": {
+    "title": "Trường ĐH Việt Nhật, ĐHQGHN tuyển dụng giảng viên",
+    "url": "https://vnu.edu.vn/truong-dh-viet-nhat-dhqghn-tuyen-dung-giang-vien-post30557.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/ban-quan-ly-du-an-dau-tu-xay-dung-dhqghn-tai-hoa-lac-tuyen-dung-vien-chuc-nam-2022-post30398.html": {
+    "title": "Ban Quản lý dự án đầu tư xây dựng ĐHQGHN tại Hòa Lạc tuyển dụng viên chức năm 2022",
+    "url": "https://vnu.edu.vn/ban-quan-ly-du-an-dau-tu-xay-dung-dhqghn-tai-hoa-lac-tuyen-dung-vien-chuc-nam-2022-post30398.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://vnu.edu.vn/cet2101-trung-tam-khao-thi-dai-hoc-quoc-gia-ha-noi-tuyen-dung-chuyen-vien-vien-to-chuc-kiem-tra-danh-gia-va-quan-ly-thi-post29749.html": {
+    "title": "[CET.21.01] Trung tâm Khảo thí Đại học Quốc gia Hà Nội tuyển dụng Chuyên viên viên Tổ chức Kiểm tra Đánh giá và Quản lý thi",
+    "url": "https://vnu.edu.vn/cet2101-trung-tam-khao-thi-dai-hoc-quoc-gia-ha-noi-tuyen-dung-chuyen-vien-vien-to-chuc-kiem-tra-danh-gia-va-quan-ly-thi-post29749.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   }
+  },
+  "uni-ulis": {
+   "https://ulis.vnu.edu.vn/tang-cuong-ket-noi-va-hop-tac-voi-cac-doanh-nghiep-tuyen-dung-sinh-vien/": {
+    "title": "Tăng cường kết nối và hợp tác với các doanh nghiệp tuyển dụng sinh viên",
+    "url": "https://ulis.vnu.edu.vn/tang-cuong-ket-noi-va-hop-tac-voi-cac-doanh-nghiep-tuyen-dung-sinh-vien/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-thai/": {
+    "title": "[Tuyển dụng 2019] Thông báo cần tuyển giảng viên Tiếng Thái",
+    "url": "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-thai/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-italia/": {
+    "title": "[Tuyển dụng 2019] Thông báo cần tuyển giảng viên Tiếng Italia",
+    "url": "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-italia/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-tay-ban-nha/": {
+    "title": "[Tuyển dụng 2019] Thông báo cần tuyển giảng viên Tiếng Tây Ban Nha",
+    "url": "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-giang-vien-tieng-tay-ban-nha/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-chuyen-vien-van-phong-doan-truong-dai-hoc-ngoai-ngu/": {
+    "title": "[Tuyển dụng 2019] Thông báo cần tuyển Chuyên viên Văn phòng Đoàn Trường Đại học Ngoại ngữ",
+    "url": "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-can-tuyen-chuyen-vien-van-phong-doan-truong-dai-hoc-ngoai-ngu/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-tuyen-2-chuyen-vien-van-phong-truong-thcs-ngoai-ngu/": {
+    "title": "[Tuyển dụng 2019] Thông báo tuyển 2 Chuyên viên văn phòng Trường THCS Ngoại ngữ",
+    "url": "https://ulis.vnu.edu.vn/tuyen-dung-2019-thong-bao-tuyen-2-chuyen-vien-van-phong-truong-thcs-ngoai-ngu/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ulis.vnu.edu.vn/tang-cuong-ket-noi-voi-cac-doanh-nghiep-tuyen-dung-sinh-vien/": {
+    "title": "Tăng cường kết nối với các doanh nghiệp tuyển dụng sinh viên",
+    "url": "https://ulis.vnu.edu.vn/tang-cuong-ket-noi-voi-cac-doanh-nghiep-tuyen-dung-sinh-vien/",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   }
+  },
+  "uni-ussh": {
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-dot-1-nam-2026-24394.html": {
+    "title": "Thông báo Kết quả vòng phỏng vấn và danh sách trúng tuyển lao động hợp đồng đợt 1 năm 2026",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-dot-1-nam-2026-24394.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-diem-xet-tuyen-vong-2-va-danh-sach-trung-tuyen-ky-tuyen-dung-vien-chuc-nam-2024-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-23800.html": {
+    "title": "Thông báo Kết quả điểm xét tuyển vòng 2 và danh sách trúng tuyển  kỳ tuyển dụng viên chức năm 2024 của Trường Đại học Khoa học Xã hội và Nhân văn",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-diem-xet-tuyen-vong-2-va-danh-sach-trung-tuyen-ky-tuyen-dung-vien-chuc-nam-2024-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-23800.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-to-chuc-le-khai-mac-va-thoi-gian-xet-tuyen-vien-chuc-vong-2-ky-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-23795.html": {
+    "title": "Thông báo Tổ chức Lễ Khai mạc và thời gian xét tuyển viên chức vòng 2 kỳ tuyển dụng viên chức của Trường Đại học Khoa học Xã hội và Nhân văn",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-to-chuc-le-khai-mac-va-thoi-gian-xet-tuyen-vien-chuc-vong-2-ky-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-23795.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/truong-dh-khxh-nv-thong-bao-tuyen-lao-dong-hop-dong-23597.html": {
+    "title": "Trường ĐH KHXH&NV thông báo tuyển lao động hợp đồng",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/truong-dh-khxh-nv-thong-bao-tuyen-lao-dong-hop-dong-23597.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-dieu-chinh-thoi-gian-to-chuc-le-khai-mac-va-thoi-gian-xet-tuyen-vien-chuc-vong-2-23067.html": {
+    "title": "Thông báo điều chỉnh thời gian tổ chức Lễ Khai mạc và thời gian xét tuyển viên chức vòng 2",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-dieu-chinh-thoi-gian-to-chuc-le-khai-mac-va-thoi-gian-xet-tuyen-vien-chuc-vong-2-23067.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-danh-sach-va-trieu-tap-thi-sinh-du-dieu-kien-tieu-chuan-tham-du-vong-2-ky-xet-tuyen-vien-chuc-23053.html": {
+    "title": "Thông báo danh sách và triệu tập thí sinh đủ điều kiện, tiêu chuẩn tham dự vòng 2 kỳ xét tuyển viên chức",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-danh-sach-va-trieu-tap-thi-sinh-du-dieu-kien-tieu-chuan-tham-du-vong-2-ky-xet-tuyen-vien-chuc-23053.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-thang-11-nam-2024-23026.html": {
+    "title": "Kết quả vòng phỏng vấn và danh sách trúng tuyển Lao động hợp đồng tháng 11 năm 2024",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-thang-11-nam-2024-23026.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-thong-bao-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22961.html": {
+    "title": "Thông báo thông báo tuyển dụng viên chức của Trường Đại học Khoa học Xã hội và Nhân văn",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-thong-bao-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22961.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-diem-xet-tuyen-vong-2-ky-tuyen-dung-vien-chuc-nam-2024-22656.html": {
+    "title": "Thông báo kết quả điểm xét tuyển vòng 2 kỳ tuyển dụng viên chức năm 2024",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-diem-xet-tuyen-vong-2-ky-tuyen-dung-vien-chuc-nam-2024-22656.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-trieu-tap-thi-sinh-tham-du-vong-2-ky-xet-tuyen-vien-chuc-tai-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22629.html": {
+    "title": "Thông báo triệu tập thí sinh tham dự vòng 2 kỳ xét tuyển viên chức tại Trường Đại học Khoa học Xã hội và Nhân văn",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-trieu-tap-thi-sinh-tham-du-vong-2-ky-xet-tuyen-vien-chuc-tai-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22629.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-tuyen-dung-vien-chuc-nam-2024-22558.html": {
+    "title": "Trường Đại học Khoa học Xã hội và Nhân văn tuyển dụng viên chức năm 2024",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-tuyen-dung-vien-chuc-nam-2024-22558.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-nam-2024-22493.html": {
+    "title": "Thông báo kết quả vòng phỏng vấn và Danh sách trúng tuyển Lao động hợp đồng năm 2024",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-nam-2024-22493.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-lao-dong-hop-dong-cho-cac-vi-tri-giang-vien-va-chuyen-vien-nam-2024-22442.html": {
+    "title": "Thông báo tuyển lao động hợp đồng cho các vị trí Giảng viên và Chuyên viên năm 2024",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-lao-dong-hop-dong-cho-cac-vi-tri-giang-vien-va-chuyen-vien-nam-2024-22442.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22440.html": {
+    "title": "Thông báo tuyển dụng viên chức của Trường Đại học Khoa học xã hội và Nhân văn",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-dung-vien-chuc-cua-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-22440.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-dot-nam-2023-22243.html": {
+    "title": "Thông báo kết quả vòng phỏng vấn và Danh sách trúng tuyển Lao động hợp đồng đợt năm 2023",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-va-danh-sach-trung-tuyen-lao-dong-hop-dong-dot-nam-2023-22243.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-lao-dong-hop-dong-nam-2023-22125.html": {
+    "title": "Thông báo tuyển lao động hợp đồng năm 2023 (22/08/2023)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-lao-dong-hop-dong-nam-2023-22125.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-trung-tuyen-lao-dong-hop-dong-dot-nam-2022-21760.html": {
+    "title": "Thông báo kết quả trúng tuyển Lao động hợp đồng đợt năm 2022 (06/02/2023)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-trung-tuyen-lao-dong-hop-dong-dot-nam-2022-21760.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-tuyen-lao-dong-hop-dong-nam-2022-21754.html": {
+    "title": "Thông báo kết quả vòng phỏng vấn tuyển Lao động hợp đồng năm 2022 (01/02/2023)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ket-qua-vong-phong-van-tuyen-lao-dong-hop-dong-nam-2022-21754.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-giao-vien-lao-dong-hop-dong-giang-day-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21699.html": {
+    "title": "Thông báo tuyển giáo viên lao động hợp đồng giảng dạy tại Trường THPT Chuyên Khoa học Xã hội và Nhân văn (15/12/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-giao-vien-lao-dong-hop-dong-giang-day-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21699.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-danh-sach-trung-tuyen-vi-tri-giao-vien-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21676.html": {
+    "title": "Thông báo danh sách trúng tuyển vị trí giáo viên tại Trường THPT Chuyên Khoa học Xã hội và Nhân văn, (05/12/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-danh-sach-trung-tuyen-vi-tri-giao-vien-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21676.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-giao-vien-giang-day-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21592.html": {
+    "title": "Thông báo tuyển giáo viên giảng dạy tại Trường THPT Chuyên Khoa học Xã hội và Nhân văn (10/10/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-tuyen-giao-vien-giang-day-tai-truong-thpt-chuyen-khoa-hoc-xa-hoi-va-nhan-van-21592.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ve-viec-cong-nhan-ket-qua-tuyen-dung-va-danh-sach-ung-vien-trung-tuyen-ky-tuyen-dung-vien-chuc-nam-2022-theo-hinh-thuc-xet-tuyen-21581.html": {
+    "title": "Thông báo về việc công nhận kết quả tuyển dụng và danh sách ứng viên trúng tuyển kỳ tuyển dụng viên chức năm 2022 theo hình thức xét tuyển (30/09/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ve-viec-cong-nhan-ket-qua-tuyen-dung-va-danh-sach-ung-vien-trung-tuyen-ky-tuyen-dung-vien-chuc-nam-2022-theo-hinh-thuc-xet-tuyen-21581.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-trieu-tap-thi-sinh-tham-du-vong-2-phong-van-ky-xet-tuyen-vien-chuc-tai-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-21518.html": {
+    "title": "Thông báo triệu tập thí sinh tham dự vòng 2 (phỏng vấn) kỳ xét tuyển viên chức tại Trường Đại học Khoa học Xã hội và Nhân văn (04/08/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-trieu-tap-thi-sinh-tham-du-vong-2-phong-van-ky-xet-tuyen-vien-chuc-tai-truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-21518.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ve-ket-qua-vong-phong-van-xet-tuyen-lao-dong-hop-dong-nam-2022-dot-2-21491.html": {
+    "title": "Thông báo về kết quả vòng phỏng vấn xét tuyển lao động hợp đồng năm 2022 (đợt 2) (20/07/2022)",
+    "url": "https://ussh.vnu.edu.vn/vi/news/tuyen-dung/thong-bao-ve-ket-qua-vong-phong-van-xet-tuyen-lao-dong-hop-dong-nam-2022-dot-2-21491.html",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   }
+  },
+  "uni-is": {},
+  "uni-dav": {},
+  "uni-ajc": {
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/quyet-dinh-vv-cong-nhan-ket-qua-tuyen-dung-vien-chuc-dot-1-nam-2023-cua-hoc-vien-bao-chi-va-tuyen-truyen-12823.htm": {
+    "title": "Quyết định v/v công nhận kết quả tuyển dụng viên chức đợt 1 năm 2023 của Học viện Báo chí và Tuyên truyền",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/quyet-dinh-vv-cong-nhan-ket-qua-tuyen-dung-vien-chuc-dot-1-nam-2023-cua-hoc-vien-bao-chi-va-tuyen-truyen-12823.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ket-qua-thi-thuc-hanh-giang-bai-va-thuc-hanh-nhiem-vu-chuyen-mon-tiep-nhan-vao-lam-vien-chuc-dot-1-nam-2023-12824.htm": {
+    "title": "Thông báo kết quả thi thực hành giảng bài và thực hành nhiệm vụ chuyên môn tiếp nhận vào làm viên chức đợt 1 năm 2023 Thông báo kết quả thi thực hành giảng bài và thực hành nhiệm vụ chuyên môn tiếp nh",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ket-qua-thi-thuc-hanh-giang-bai-va-thuc-hanh-nhiem-vu-chuyen-mon-tiep-nhan-vao-lam-vien-chuc-dot-1-nam-2023-12824.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/ket-qua-thi-thuc-hanh-giang-bai-xet-tuyen-dung-giang-vien-nam-2021-11184.htm": {
+    "title": "Kết quả thi thực hành giảng bài, xét tuyển dụng giảng viên năm 2021",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/ket-qua-thi-thuc-hanh-giang-bai-xet-tuyen-dung-giang-vien-nam-2021-11184.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ket-qua-xet-tuyen-truong-hop-dac-biet-trong-tuyen-dung-vien-chuc-nam-2020-9578.htm": {
+    "title": "Thông báo kết quả xét tuyển trường hợp đặc biệt trong tuyển dụng viên chức năm 2020",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ket-qua-xet-tuyen-truong-hop-dac-biet-trong-tuyen-dung-vien-chuc-nam-2020-9578.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ve-viec-ket-qua-xet-tuyen-vien-chuc-9394.htm": {
+    "title": "Thông báo về việc kết quả xét tuyển viên chức",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-ve-viec-ket-qua-xet-tuyen-vien-chuc-9394.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-tuyen-dung-cong-chuc-nam-2020-9417.htm": {
+    "title": "Thông báo tuyển dụng công chức năm 2020",
+    "url": "https://ajc.hcma.vn/tuyen-dung-can-bo/thong-bao-tuyen-dung-cong-chuc-nam-2020-9417.htm",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   }
+  },
+  "gnews-gv": {
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUlwNVlHblgwNzYyVVJkUUlVQzFyamRTR3ZwN3JmblBQWmFENi0tckF2SFVxMFUxSUtLdTdWdmxfSG9uUlVZSmNTN3A0dzh3bTFxYVJkQWM1RWoxTTVtSWNWdTJsdC04ZFJZVF83WEZad21KMXI1TTFkNXN0MHpEdjJFVzUxaUdUWXhVaXpiQnU1ZGcwMlM5bW13?oc=5": {
+    "title": "HaUI tuyển 66 giảng viên, hỗ trợ giáo sư tới 1 tỷ đồng - ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI (Wed, 02 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUlwNVlHblgwNzYyVVJkUUlVQzFyamRTR3ZwN3JmblBQWmFENi0tckF2SFVxMFUxSUtLdTdWdmxfSG9uUlVZSmNTN3A0dzh3bTFxYVJkQWM1RWoxTTVtSWNWdTJsdC04ZFJZVF83WEZad21KMXI1TTFkNXN0MHpEdjJFVzUxaUdUWXhVaXpiQnU1ZGcwMlM5bW13?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Qnl5VWpNOEVuRV84Wm94dkN3MVhMOHNTZExBZEpxbmFKRWUzblBpWW1JNXV2UlFPaUV3REtheUNsZ2tLZW9LTDFkaHRHRDluN0EzSVpUM0lMV2xLenBpaThvU01MNjg0SjIzckxneVZLZ1RnWlE?oc=5": {
+    "title": "Mùa tuyển dụng giảng viên - Báo Tuổi Trẻ (Mon, 30 Nov 2026)",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Qnl5VWpNOEVuRV84Wm94dkN3MVhMOHNTZExBZEpxbmFKRWUzblBpWW1JNXV2UlFPaUV3REtheUNsZ2tLZW9LTDFkaHRHRDluN0EzSVpUM0lMV2xLenBpaThvU01MNjg0SjIzckxneVZLZ1RnWlE?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjZVWVEtUGVwWkgxZVZhT04yQldFZmpualRIdUJVaTNJakpJZDNZWjZwc2ZLMm1zOENUeWQ3bnFnSHE2ZGNXTlZHdk9TRXBBbEZvUDRCRTlqblprRm9XZFJvMGlqTnFhWElDLURxcDZaX0RSSDNiUHVEalVjR3BEbkFsTExjXy1DVTV6OXhR?oc=5": {
+    "title": "Loạt đại học chạy đua tuyển giảng viên, lương đến 150 triệu đồng - VnExpress (Mon, 12 Oct 2026)",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjZVWVEtUGVwWkgxZVZhT04yQldFZmpualRIdUJVaTNJakpJZDNZWjZwc2ZLMm1zOENUeWQ3bnFnSHE2ZGNXTlZHdk9TRXBBbEZvUDRCRTlqblprRm9XZFJvMGlqTnFhWElDLURxcDZaX0RSSDNiUHVEalVjR3BEbkFsTExjXy1DVTV6OXhR?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkJYNWNmZktueGR3RGJNUVlYNW1RUjlWa0kxdzB2ODFhNjctd1VlX0ZWMVdWdmJqM29zdkNZejU0Nm1FRGpwY2RDRjB4NGNOcmZCVkhVdTFPQzR2dlhtTEJQem45UHdTUWJrTGZZVHZydU1FOUYtTDA3MklmS1h5YTJUVDJHS1IycWNJXzdaUW54U1dZT21xMWV6OVVFWU5Ra1VDb0Z6LWxQY21yZmkzV0Rpa2xPbUg0bUE?oc=5": {
+    "title": "Trường Đại học Sư phạm - Đại học Đà Nẵng thông báo tuyển dụng 17 viên chức năm 2026 - Giáo dục Việt Nam (Mon, 19 Oct 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkJYNWNmZktueGR3RGJNUVlYNW1RUjlWa0kxdzB2ODFhNjctd1VlX0ZWMVdWdmJqM29zdkNZejU0Nm1FRGpwY2RDRjB4NGNOcmZCVkhVdTFPQzR2dlhtTEJQem45UHdTUWJrTGZZVHZydU1FOUYtTDA3MklmS1h5YTJUVDJHS1IycWNJXzdaUW54U1dZT21xMWV6OVVFWU5Ra1VDb0Z6LWxQY21yZmkzV0Rpa2xPbUg0bUE?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbnVlT0ZPZWp4dFFuZE9xNExDVXA0a2d3Vl9RUVE4NGRVaFhTd1JUNXFJZVpwd1BXUFFySWRUQjhRZ2VnZWdGNTF2ZGxJYy1UbHBzWnBBUXM1OXIwcWJHWHB3czl0VVBTTllsWk1pT0ZMUjdmQVJHTW5xZFhxZXcwNlN5VU9ucS04VUc4enZZUEtLby1CMk51czJFNkRraHVrUjl6X05kVzI0T1dWMHphYkdJV0ZYSXNFdnNOcHBwVV9nZWZnU3lQTUpKOVAzbHNWRDVJWHVUMXlGcEtwQ1ZyWlBtdG14Y2VjUXczT19WSTdpaVhrbFNYRmhvRkI?oc=5": {
+    "title": "Tập đoàn của ông Trương Gia Bình tuyển 4 vị trí, đảm bảo thu nhập từ 500 triệu đồng/năm, thưởng thêm 100 triệu nếu làm được 1 việc - CafeF (Thu, 05 Nov 2026)",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbnVlT0ZPZWp4dFFuZE9xNExDVXA0a2d3Vl9RUVE4NGRVaFhTd1JUNXFJZVpwd1BXUFFySWRUQjhRZ2VnZWdGNTF2ZGxJYy1UbHBzWnBBUXM1OXIwcWJHWHB3czl0VVBTTllsWk1pT0ZMUjdmQVJHTW5xZFhxZXcwNlN5VU9ucS04VUc4enZZUEtLby1CMk51czJFNkRraHVrUjl6X05kVzI0T1dWMHphYkdJV0ZYSXNFdnNOcHBwVV9nZWZnU3lQTUpKOVAzbHNWRDVJWHVUMXlGcEtwQ1ZyWlBtdG14Y2VjUXczT19WSTdpaVhrbFNYRmhvRkI?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjN1XzUtekFnUl9kUmFTSkFVQjNBNnd3eXgtM2tEcjJJYzBVcUpBUUFjUlM2c2c5MWpQRFN3eUxVM2RHTC1INWZaQW1vWGtDckdxN0dwckMySW1KTXZod3FmQUZTeFJKdXoxREhIcXY3dzFRNHA0cXFCbkxMOEU5bld0WHFhbnpmV213UXg0UHZXMkJuSHNMLU9lWWYzdWtDV1h2X1E2cE1oSmZRZUtVTWFvbk5ldw?oc=5": {
+    "title": "Một trường đại học chi hơn nửa tỷ chiêu mộ giáo sư làm giảng viên - Tin tức 24h (Tue, 27 Oct 2026)",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjN1XzUtekFnUl9kUmFTSkFVQjNBNnd3eXgtM2tEcjJJYzBVcUpBUUFjUlM2c2c5MWpQRFN3eUxVM2RHTC1INWZaQW1vWGtDckdxN0dwckMySW1KTXZod3FmQUZTeFJKdXoxREhIcXY3dzFRNHA0cXFCbkxMOEU5bld0WHFhbnpmV213UXg0UHZXMkJuSHNMLU9lWWYzdWtDV1h2X1E2cE1oSmZRZUtVTWFvbk5ldw?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFAwc2FrbE5HSWJxa2lNVVlzZzh4QnhuejNxRnI1WEF3VXpBTFh3OGUwSXQ4cm1sU016c2RpcnFBU2d3SzRzclU4Q090UVp0SVpYcG9vdUNOVkdmSmJkcVpMQnE2RnpMOUNmdjdrZEdkSWd2Nm9GVXRmc29zNHpPRTZmRG1EUGFSQWVkMnVHOUc?oc=5": {
+    "title": "UEH tuyển giảng viên, nhà quản lý cho cơ sở Nha Trang - VnExpress (Wed, 21 Oct 2026)",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFAwc2FrbE5HSWJxa2lNVVlzZzh4QnhuejNxRnI1WEF3VXpBTFh3OGUwSXQ4cm1sU016c2RpcnFBU2d3SzRzclU4Q090UVp0SVpYcG9vdUNOVkdmSmJkcVpMQnE2RnpMOUNmdjdrZEdkSWd2Nm9GVXRmc29zNHpPRTZmRG1EUGFSQWVkMnVHOUc?oc=5",
+    "first_seen": "2026-12-09 04:14",
+    "baseline": true
+   }
+  }
  },
  "status": {
   "uk-recruit": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "uk-fcdo": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "au-careers": {
    "ok": true,
-   "msg": "OK – 4 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 4 link tuyển dụng"
   },
   "nz-embassy": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "sg-updates": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "eu-delegation": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "eu-eeas": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "nl-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "de-embassy": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "se-news": {
    "ok": false,
@@ -267,52 +610,88 @@
   },
   "dk-vacancy": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "dk-news": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "no-news": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "be-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "fr-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "it-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "cz-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "hu-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "pl-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "sddc": {
    "ok": true,
-   "msg": "OK – 20 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 20 link tuyển dụng"
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng (lần đầu: đã ghi nhớ)"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "gnews-en": {
    "ok": true,
+   "msg": "OK – 0 link tuyển dụng"
+  },
+  "uni-sis": {
+   "ok": true,
    "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-vnu": {
+   "ok": true,
+   "msg": "OK – 11 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-ulis": {
+   "ok": true,
+   "msg": "OK – 7 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-ussh": {
+   "ok": true,
+   "msg": "OK – 24 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-is": {
+   "ok": true,
+   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-dav": {
+   "ok": true,
+   "msg": "OK – 0 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-ajc": {
+   "ok": true,
+   "msg": "OK – 6 link tuyển dụng (lần đầu: đã ghi nhớ)"
+  },
+  "uni-ftu": {
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1955 ms: Could not connect to server"
+  },
+  "gnews-gv": {
+   "ok": true,
+   "msg": "OK – 7 link tuyển dụng (lần đầu: đã ghi nhớ)"
   }
  },
- "last_run": "2026-12-08 21:04"
+ "last_run": "2026-12-09 04:14"
 }
