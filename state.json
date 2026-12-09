@@ -692,12 +692,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https:/"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 694 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 6 link tuyển dụng"
   }
  },
- "last_run": "2026-12-09 13:40"
+ "last_run": "2026-12-09 18:40"
 }
