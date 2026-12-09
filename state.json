@@ -656,7 +656,7 @@
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "gnews-en": {
    "ok": true,
@@ -696,8 +696,8 @@
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 5 link tuyển dụng, 1 mới"
+   "msg": "OK – 6 link tuyển dụng"
   }
  },
- "last_run": "2026-12-09 09:21"
+ "last_run": "2026-12-09 13:40"
 }
