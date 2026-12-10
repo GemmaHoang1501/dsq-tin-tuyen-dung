@@ -576,6 +576,12 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUh0eUlOYV82ZjZRRkZ5Y0NWai02R0NCZzZMallkSUdyYlo4dUxRN0toRUdScTNXeVJHOXlmeHBvT3hFVFJ1NUN4U0g4cm1OVWVhamM4aHFfRDUtZTczQmlFaXFQLWdTYUdDRnpFU3NQWndxVmQ2d2E1M1VFVFlBdEljdGZPc2FyM1dPdzhmME4wRWRsS2dN?oc=5",
     "first_seen": "2026-12-10 09:52",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjBieXlZV2htZlBQMXBUZFNxejZpSE1CY2djX3NCbGRjWm55MG5McTk3TXhteE1LVGEzc2plNTI3RTJDbXYydHUwbDk3dTVlUDZDZE9pZDlNY3BuNTZHTEF2aEM2UWUtSVJ6NU9Ja0pTR3paRkZXV01tUDdOZUFKaVJ2VzF4ajdvNzh2NGg5Y0pkWnZHc0NmZGxCWkdtMXVWcS1JTWo4S2o?oc=5": {
+    "title": "Một trường đại học chi hơn nửa tỷ chiêu mộ giáo sư làm giảng viên - CafeF (Tue, 27 Oct 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjBieXlZV2htZlBQMXBUZFNxejZpSE1CY2djX3NCbGRjWm55MG5McTk3TXhteE1LVGEzc2plNTI3RTJDbXYydHUwbDk3dTVlUDZDZE9pZDlNY3BuNTZHTEF2aEM2UWUtSVJ6NU9Ja0pTR3paRkZXV01tUDdOZUFKaVJ2VzF4ajdvNzh2NGg5Y0pkWnZHc0NmZGxCWkdtMXVWcS1JTWo4S2o?oc=5",
+    "first_seen": "2026-12-10 13:46",
+    "baseline": false
    }
   }
  },
@@ -698,12 +704,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3326 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https:/"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 7 link tuyển dụng, 1 mới"
   }
  },
- "last_run": "2026-12-10 09:52"
+ "last_run": "2026-12-10 13:46"
 }
