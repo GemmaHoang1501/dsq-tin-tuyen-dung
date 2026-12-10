@@ -570,6 +570,12 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHhiRXR0Ym9uZ1lHeFJ2dXNlZ29fakxsbm9PWVhKSkdlMmZ0UzlVTG1FOC1pcnVNNmh5Yl9TcTl0S2NyVV84UjJRaW1BQnJvdWExZlJQd0duWk5DWW43TXMtMUhWOFhwd2RUZ2FJSVJWcXNySjdUWWlMVXhNSEduYzZCX3R5MDUyUzdJRXpxSnNTUDYyd0ZRMlV6RDNHYU8ybnRaMUJvOE14ODcyTW0wUw?oc=5",
     "first_seen": "2026-12-09 09:21",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUh0eUlOYV82ZjZRRkZ5Y0NWai02R0NCZzZMallkSUdyYlo4dUxRN0toRUdScTNXeVJHOXlmeHBvT3hFVFJ1NUN4U0g4cm1OVWVhamM4aHFfRDUtZTczQmlFaXFQLWdTYUdDRnpFU3NQWndxVmQ2d2E1M1VFVFlBdEljdGZPc2FyM1dPdzhmME4wRWRsS2dN?oc=5": {
+    "title": "Trường Đại học Hà Nội tuyển dụng giảng viên cơ hữu - Báo Giáo dục và Thời đại Online (Tue, 24 Nov 2026)",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUh0eUlOYV82ZjZRRkZ5Y0NWai02R0NCZzZMallkSUdyYlo4dUxRN0toRUdScTNXeVJHOXlmeHBvT3hFVFJ1NUN4U0g4cm1OVWVhamM4aHFfRDUtZTczQmlFaXFQLWdTYUdDRnpFU3NQWndxVmQ2d2E1M1VFVFlBdEljdGZPc2FyM1dPdzhmME4wRWRsS2dN?oc=5",
+    "first_seen": "2026-12-10 09:52",
+    "baseline": false
    }
   }
  },
@@ -692,12 +698,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 694 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3326 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 6 link tuyển dụng"
+   "msg": "OK – 7 link tuyển dụng, 1 mới"
   }
  },
- "last_run": "2026-12-09 18:40"
+ "last_run": "2026-12-10 09:52"
 }
