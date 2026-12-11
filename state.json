@@ -40,6 +40,12 @@
     "url": "https://austradejobs.nga.net.au/cp/index.cfm?event=jobs.jati&returnToEvent=jobs.home&jobID=DBF0461B-247B-1AE8-793D-BF4B4D74451C&audienceTypeCode=HID&UseAudienceTypeLanguage=1",
     "first_seen": "2026-12-08 21:04",
     "baseline": true
+   },
+   "https://dfatcareers.nga.net.au/?jati=FA83F2A6-BBDB-B881-4D89-ED917FFBD96A": {
+    "title": "Senior Public Diplomacy Officer",
+    "url": "https://dfatcareers.nga.net.au/?jati=FA83F2A6-BBDB-B881-4D89-ED917FFBD96A",
+    "first_seen": "2026-12-11 09:49",
+    "baseline": false
    }
   },
   "nz-embassy": {
@@ -596,7 +602,7 @@
   },
   "au-careers": {
    "ok": true,
-   "msg": "OK – 4 link tuyển dụng"
+   "msg": "OK – 5 link tuyển dụng, 1 mới"
   },
   "nz-embassy": {
    "ok": true,
@@ -704,12 +710,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1556 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3281 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 7 link tuyển dụng"
+   "msg": "OK – 8 link tuyển dụng"
   }
  },
- "last_run": "2026-12-10 18:41"
+ "last_run": "2026-12-11 09:49"
 }
