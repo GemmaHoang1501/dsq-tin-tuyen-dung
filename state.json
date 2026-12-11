@@ -602,7 +602,7 @@
   },
   "au-careers": {
    "ok": true,
-   "msg": "OK – 5 link tuyển dụng, 1 mới"
+   "msg": "OK – 5 link tuyển dụng"
   },
   "nz-embassy": {
    "ok": true,
@@ -669,8 +669,8 @@
    "msg": "OK – 0 link tuyển dụng"
   },
   "sddc": {
-   "ok": true,
-   "msg": "OK – 20 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (28) Operation timed out after 40000 milliseconds with 0 bytes received"
   },
   "gnews-vi": {
    "ok": true,
@@ -710,12 +710,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3281 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1363 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 8 link tuyển dụng"
+   "msg": "OK – 7 link tuyển dụng"
   }
  },
- "last_run": "2026-12-11 09:49"
+ "last_run": "2026-12-11 13:36"
 }
