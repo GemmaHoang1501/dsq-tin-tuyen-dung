@@ -633,12 +633,12 @@
    "msg": "lỗi: HTTP 403 "
   },
   "dk-vacancy": {
-   "ok": false,
-   "msg": "lỗi: HTTP 406 "
+   "ok": true,
+   "msg": "OK – 0 link tuyển dụng"
   },
   "dk-news": {
-   "ok": false,
-   "msg": "lỗi: HTTP 406 "
+   "ok": true,
+   "msg": "OK – 0 link tuyển dụng"
   },
   "no-news": {
    "ok": true,
@@ -710,12 +710,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3497 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 4288 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 7 link tuyển dụng"
   }
  },
- "last_run": "2026-12-12 13:27"
+ "last_run": "2026-12-12 18:00"
 }
