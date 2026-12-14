@@ -681,8 +681,8 @@
    "msg": "OK – 0 link tuyển dụng"
   },
   "uni-sis": {
-   "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 500 "
   },
   "uni-vnu": {
    "ok": true,
@@ -710,12 +710,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1438 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1684 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 6 link tuyển dụng"
   }
  },
- "last_run": "2026-12-13 18:16"
+ "last_run": "2026-12-14 09:55"
 }
