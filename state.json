@@ -226,6 +226,12 @@
     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOand0TjRLMTVYelpRLW53WjlFMnpuUkEwUzhtN1c5cWNCSUYtM3pPOThBMFNCUV9QdnFGbGZiWFAzSUZrUEtuYzJZZEp5cnM5cWk5VmFXNklQekFpTnYxdlFfUTlaUEJWYkdWVkg0RkZHRDhHdHhOT3Rrc3BSRUNEY3Q5SjF6d2JoOTlRYVEybHJFeTlwVlQ1Z1ViSFFlRHlZMk1XZGNlQUpCS1QwbUdwWnBOXzhFNm5YTDJqLW9aQWRzaENVMlNpbGdZUDkyNUsyRkhFRng4Y25QOXh0a1dOWmdyaThRUTFRbEg0ZnlmbGRCTXdvaC1hNkRENWt6YTRobUFvd0dHdlZFTDZzVE8yMFVvbVV0VlY5bktnR2Q2UjRwWXV1?oc=5",
     "first_seen": "2026-12-08 21:04",
     "baseline": true
+   },
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2R5YjVUcnF3d0d5UEJfQ3VTTUpmM1l2TUNIN1Uxc044cjhScDlYak5JN1QzSzF1NnlKbHY1Vk93UW9nQ1dHejAxWlZhRlZIWldob2RXaDM1YTItaEdzV2FNWW4yWVM5M2hXZGh2Q0NUYTZqS1NmVDV6QVlJcmc3Wk9CUV9ucFY5WmNWdzdyZmpPOUVaVUhuY2N5RGNKVnE2OWtvNXJpOGt2U05yYTNRV1hJLTUtZzh1bU9YTEpuNjl5SmwzUlBKMw?oc=5": {
+    "title": "Hà Nội hướng dẫn doanh nghiệp đăng tin tuyển dụng lao động nước ngoài trên Cổng việc làm - Laodong.vn (Wed, 16 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2R5YjVUcnF3d0d5UEJfQ3VTTUpmM1l2TUNIN1Uxc044cjhScDlYak5JN1QzSzF1NnlKbHY1Vk93UW9nQ1dHejAxWlZhRlZIWldob2RXaDM1YTItaEdzV2FNWW4yWVM5M2hXZGh2Q0NUYTZqS1NmVDV6QVlJcmc3Wk9CUV9ucFY5WmNWdzdyZmpPOUVaVUhuY2N5RGNKVnE2OWtvNXJpOGt2U05yYTNRV1hJLTUtZzh1bU9YTEpuNjl5SmwzUlBKMw?oc=5",
+    "first_seen": "2026-12-16 17:47",
+    "baseline": false
    }
   },
   "gnews-en": {},
@@ -686,7 +692,7 @@
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "msg": "OK – 1 link tuyển dụng, 1 mới"
   },
   "gnews-en": {
    "ok": true,
@@ -722,12 +728,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20)\nMore details here: https:/"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 2108 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 10 link tuyển dụng"
+   "msg": "OK – 9 link tuyển dụng"
   }
  },
- "last_run": "2026-12-16 12:39"
+ "last_run": "2026-12-16 17:47"
 }
