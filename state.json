@@ -94,7 +94,14 @@
   "no-news": {},
   "be-embassy": {},
   "fr-embassy": {},
-  "it-embassy": {},
+  "it-embassy": {
+   "https://ambhanoi.esteri.it/en/news/dall_ambasciata/2026/12/aics-hanoi-avviso-per-la-selezione-di-personale-con-contratto-a-tempo-indeterminato-profilo-concetto-amministrativo-contabile/": {
+    "title": "Read article: AICS Hanoi | Notice of Selection for Permanent Staff – Administrative/Accounting Officer",
+    "url": "https://ambhanoi.esteri.it/en/news/dall_ambasciata/2026/12/aics-hanoi-avviso-per-la-selezione-di-personale-con-contratto-a-tempo-indeterminato-profilo-concetto-amministrativo-contabile/",
+    "first_seen": "2026-12-17 17:40",
+    "baseline": false
+   }
+  },
   "cz-embassy": {},
   "hu-embassy": {},
   "pl-embassy": {},
@@ -658,7 +665,7 @@
   },
   "dk-vacancy": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng"
+   "msg": "OK – 0 link tuyển dụng"
   },
   "dk-news": {
    "ok": true,
@@ -678,7 +685,7 @@
   },
   "it-embassy": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "msg": "OK – 1 link tuyển dụng, 1 mới"
   },
   "cz-embassy": {
    "ok": true,
@@ -734,12 +741,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1686 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1608 ms: Could not connect to server"
   },
   "gnews-gv": {
-   "ok": true,
-   "msg": "OK – 9 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 429 "
   }
  },
- "last_run": "2026-12-17 12:40"
+ "last_run": "2026-12-17 17:40"
 }
