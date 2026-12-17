@@ -606,6 +606,12 @@
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPckZvZjJuOVFxOW1MSTA1cUpnRWdXUVQ5ejNJQ2xqd0RxN0RQaHB4RHBqLWFmejA5cHhzZnVOSm1KS0dscjlsM2NFaW9WMkJSU2lrVHlPSm1VdjRxaktsME00Q0pWN2M2b3czdEd3bmVqNmh5R0hCRi03WFc4Nm5rUHpCeW9BcEVRaHAwTTBiLUtwSXk5TnFpM0xVZWcxT1FlQjI2WVZTaU4yQWYwM3htUUhNUE1PblgwWDlRQWVyYWIzNGZlOVE2R0lR?oc=5",
     "first_seen": "2026-12-16 08:57",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTUyVG1jTEpHRUhWZFRIX0p5bFdheXdMQ0VBRHhnMlR5aE55eHJFVUhndFFiZEJvTDI5SlhJcm90dkx5QVBzY2RWLTlPZWNTVkFURXVaUDh0Yy1HRl9Lc1BSWUJpZWpRb2JqLVk2MmRHTmc5OWJ2bEs5ckIya0xKTFp3aldHbXB4TWpSdDFabldLMTNRSklvdWkzT2U3cUVKMkJrMzJ1VTZTOGFhb0dKSi1aOWlBaDItbHBlal9jeTUxZGZWUy1TbVhXY3o?oc=5": {
+    "title": "Đãi ngộ cao, ưu tiên cấp kinh phí NCKH, trường đại học cạnh tranh thu hút giảng viên tiến sĩ giỏi - Giáo dục Việt Nam (Wed, 16 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTUyVG1jTEpHRUhWZFRIX0p5bFdheXdMQ0VBRHhnMlR5aE55eHJFVUhndFFiZEJvTDI5SlhJcm90dkx5QVBzY2RWLTlPZWNTVkFURXVaUDh0Yy1HRl9Lc1BSWUJpZWpRb2JqLVk2MmRHTmc5OWJ2bEs5ckIya0xKTFp3aldHbXB4TWpSdDFabldLMTNRSklvdWkzT2U3cUVKMkJrMzJ1VTZTOGFhb0dKSi1aOWlBaDItbHBlal9jeTUxZGZWUy1TbVhXY3o?oc=5",
+    "first_seen": "2026-12-17 08:50",
+    "baseline": false
    }
   }
  },
@@ -623,8 +629,8 @@
    "msg": "OK – 5 link tuyển dụng"
   },
   "nz-embassy": {
-   "ok": true,
-   "msg": "OK – 1 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (28) Operation timed out after 40001 milliseconds with 0 bytes received"
   },
   "sg-updates": {
    "ok": true,
@@ -691,8 +697,8 @@
    "msg": "OK – 20 link tuyển dụng"
   },
   "gnews-vi": {
-   "ok": true,
-   "msg": "OK – 1 link tuyển dụng, 1 mới"
+   "ok": false,
+   "msg": "lỗi: HTTP 429 "
   },
   "gnews-en": {
    "ok": true,
@@ -728,12 +734,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 2108 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1455 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 9 link tuyển dụng"
+   "msg": "OK – 10 link tuyển dụng, 1 mới"
   }
  },
- "last_run": "2026-12-16 17:47"
+ "last_run": "2026-12-17 08:50"
 }
