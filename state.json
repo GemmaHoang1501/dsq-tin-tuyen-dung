@@ -46,6 +46,12 @@
     "url": "https://dfatcareers.nga.net.au/?jati=FA83F2A6-BBDB-B881-4D89-ED917FFBD96A",
     "first_seen": "2026-12-11 09:49",
     "baseline": false
+   },
+   "https://dfatcareers.nga.net.au/?jati=BBD241AC-B874-1529-E393-ED931F66FB07": {
+    "title": "Senior Corporate Management Officer - Finance and Human Resources",
+    "url": "https://dfatcareers.nga.net.au/?jati=BBD241AC-B874-1529-E393-ED931F66FB07",
+    "first_seen": "2026-12-18 12:39",
+    "baseline": false
    }
   },
   "nz-embassy": {
@@ -639,7 +645,7 @@
   },
   "au-careers": {
    "ok": true,
-   "msg": "OK – 5 link tuyển dụng"
+   "msg": "OK – 6 link tuyển dụng, 1 mới"
   },
   "nz-embassy": {
    "ok": true,
@@ -711,7 +717,7 @@
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng, 1 mới"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "gnews-en": {
    "ok": true,
@@ -747,12 +753,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1561 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3748 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 8 link tuyển dụng"
   }
  },
- "last_run": "2026-12-18 08:50"
+ "last_run": "2026-12-18 12:39"
 }
