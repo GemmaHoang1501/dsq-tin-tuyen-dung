@@ -239,6 +239,12 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2R5YjVUcnF3d0d5UEJfQ3VTTUpmM1l2TUNIN1Uxc044cjhScDlYak5JN1QzSzF1NnlKbHY1Vk93UW9nQ1dHejAxWlZhRlZIWldob2RXaDM1YTItaEdzV2FNWW4yWVM5M2hXZGh2Q0NUYTZqS1NmVDV6QVlJcmc3Wk9CUV9ucFY5WmNWdzdyZmpPOUVaVUhuY2N5RGNKVnE2OWtvNXJpOGt2U05yYTNRV1hJLTUtZzh1bU9YTEpuNjl5SmwzUlBKMw?oc=5",
     "first_seen": "2026-12-16 17:47",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnNIZEkzVzJtSXRxeU45WEFJeWFPYmktSHJHWERKZTlGUlVDY0ZxNV9COVJfbWliRkpnUHJFR3FCLWduSFZWU1pOeXdUTG9GY1NYV0UxeEF4YnlnSmYtM0Y4WHRpdU02MFJndDlLMHo0a2FPa1J0ekNWZmE4R1I4dG5mYmZnY0U3MzFZam5pREdkSGlqWjkxQzI5ck5IQjdvcDZrSUM3aDBoeExLY3Q4aTlHMzBDekpIaDRr?oc=5": {
+    "title": "Đồng Tháp tạm dừng tuyển dụng, điều chuyển cán bộ, công chức để rà soát biên chế - VOV.VN (Sun, 06 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnNIZEkzVzJtSXRxeU45WEFJeWFPYmktSHJHWERKZTlGUlVDY0ZxNV9COVJfbWliRkpnUHJFR3FCLWduSFZWU1pOeXdUTG9GY1NYV0UxeEF4YnlnSmYtM0Y4WHRpdU02MFJndDlLMHo0a2FPa1J0ekNWZmE4R1I4dG5mYmZnY0U3MzFZam5pREdkSGlqWjkxQzI5ck5IQjdvcDZrSUM3aDBoeExLY3Q4aTlHMzBDekpIaDRr?oc=5",
+    "first_seen": "2026-12-18 08:50",
+    "baseline": false
    }
   },
   "gnews-en": {},
@@ -685,7 +691,7 @@
   },
   "it-embassy": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng, 1 mới"
+   "msg": "OK – 1 link tuyển dụng"
   },
   "cz-embassy": {
    "ok": true,
@@ -705,7 +711,7 @@
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "msg": "OK – 1 link tuyển dụng, 1 mới"
   },
   "gnews-en": {
    "ok": true,
@@ -741,12 +747,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1608 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1561 ms: Could not connect to server"
   },
   "gnews-gv": {
-   "ok": false,
-   "msg": "lỗi: HTTP 429 "
+   "ok": true,
+   "msg": "OK – 8 link tuyển dụng"
   }
  },
- "last_run": "2026-12-17 17:40"
+ "last_run": "2026-12-18 08:50"
 }
