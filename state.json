@@ -702,8 +702,8 @@
    "msg": "OK – 0 link tuyển dụng"
   },
   "it-embassy": {
-   "ok": true,
-   "msg": "OK – 1 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (28) Connection timed out after 40002 milliseconds"
   },
   "cz-embassy": {
    "ok": true,
@@ -759,12 +759,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1935 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 388 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 4 link tuyển dụng"
   }
  },
- "last_run": "2026-12-22 08:57"
+ "last_run": "2026-12-22 12:45"
 }
