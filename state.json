@@ -759,12 +759,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1518 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3812 ms: Could not connect to server"
   },
   "gnews-gv": {
-   "ok": true,
-   "msg": "OK – 5 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 429 "
   }
  },
- "last_run": "2026-12-23 12:46"
+ "last_run": "2026-12-23 17:45"
 }
