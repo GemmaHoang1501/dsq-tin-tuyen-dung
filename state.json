@@ -754,17 +754,17 @@
    "msg": "OK – 0 link tuyển dụng"
   },
   "uni-ajc": {
-   "ok": true,
-   "msg": "OK – 6 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (6) Could not resolve host: ajc.hcma.vn"
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 600 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 4427 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 5 link tuyển dụng"
   }
  },
- "last_run": "2026-12-22 17:44"
+ "last_run": "2026-12-23 08:56"
 }
