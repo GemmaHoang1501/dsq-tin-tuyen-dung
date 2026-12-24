@@ -637,6 +637,18 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUVRYlRBNTlaZ2dHMzBRZFptLUItbUxqcDhsMllXSWp0aEI4LVlkbkFQSXNtS0JhYnZLT0k5aU0ycXF4LU92T3N4cV94ZGNuNkRPcG1fVDczY0pQaUs3VmJnc2lHY01KSXQzX2RKSE10MUh0Z0d2cTN3MXV4VTFqaURQM18xUjBiTlFHSHVncHFCd2RFY1c4LXJVbmItaTBhN3hGc3pwTFJKdFlmdmhQeV9lRQ?oc=5",
     "first_seen": "2026-12-21 12:56",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmJqaVZ5UWx4VFJjeG41dERHd0s3YXU0cEI2ZGV6MWNXb1BMUElTSXowR3hDRGVQSU5lU2pZRWJQd1dkS0tmSXRybERUby1sXzRCRkVwRDVWMnVXMmpqSzhVakRlSzJRM3djaHFfcjE3OWxHMnZfRUpUc1dONHZWTUVKdWFQbUpydmIxNVZSM2NVX1FqaXFRNktQNUoyNUs5ejNsWEwzUGtVb2E3MnRLeGQ3dmJpdzE1bXlVVmxDT3NBQQ?oc=5": {
+    "title": "Nhiều trường đại học ở miền Trung và miền Nam có nhu cầu tuyển dụng giảng viên tăng cao - Giáo dục Việt Nam (Wed, 23 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmJqaVZ5UWx4VFJjeG41dERHd0s3YXU0cEI2ZGV6MWNXb1BMUElTSXowR3hDRGVQSU5lU2pZRWJQd1dkS0tmSXRybERUby1sXzRCRkVwRDVWMnVXMmpqSzhVakRlSzJRM3djaHFfcjE3OWxHMnZfRUpUc1dONHZWTUVKdWFQbUpydmIxNVZSM2NVX1FqaXFRNktQNUoyNUs5ejNsWEwzUGtVb2E3MnRLeGQ3dmJpdzE1bXlVVmxDT3NBQQ?oc=5",
+    "first_seen": "2026-12-24 08:57",
+    "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanY5U3ZkVExYM2k2U1htYktTZzRmRkRRdXAwbng0WWFLQmlGckVUaWtza19ETEk4UDJpSWpCYU1iSVllMnBsbFVwT25mMFZweG9BSTdJUVJIdEMxT3RnT1NZOVZ2Y2I3WEl3dGIxOV9Pb1dYOFZfTnNKX1BOUTI3N1cxWWFjcndrUmh1azdLTUNFckl5d2x4WHVpa3dJZlc4aGlaUGJyREtfUQ?oc=5": {
+    "title": "Trường Công đoàn Giáo dục Việt Nam tuyển dụng 6 vị trí, ưu tiên người có kinh nghiệm - Vietnam.vn (Wed, 23 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanY5U3ZkVExYM2k2U1htYktTZzRmRkRRdXAwbng0WWFLQmlGckVUaWtza19ETEk4UDJpSWpCYU1iSVllMnBsbFVwT25mMFZweG9BSTdJUVJIdEMxT3RnT1NZOVZ2Y2I3WEl3dGIxOV9Pb1dYOFZfTnNKX1BOUTI3N1cxWWFjcndrUmh1azdLTUNFckl5d2x4WHVpa3dJZlc4aGlaUGJyREtfUQ?oc=5",
+    "first_seen": "2026-12-24 08:57",
+    "baseline": false
    }
   }
  },
@@ -714,8 +726,8 @@
    "msg": "OK – 0 link tuyển dụng"
   },
   "pl-embassy": {
-   "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "ok": false,
+   "msg": "lỗi: HTTP 000 curl: (28) Connection timed out after 40002 milliseconds"
   },
   "sddc": {
    "ok": true,
@@ -759,12 +771,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3812 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 3244 ms: Could not connect to server"
   },
   "gnews-gv": {
-   "ok": false,
-   "msg": "lỗi: HTTP 429 "
+   "ok": true,
+   "msg": "OK – 8 link tuyển dụng, 2 mới"
   }
  },
- "last_run": "2026-12-23 17:45"
+ "last_run": "2026-12-24 08:57"
 }
