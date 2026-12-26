@@ -655,6 +655,12 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWhONHVDMTF4UjhhdlBaSTFtdi1uUDBBU3ZLLW5BTkNwczFGTlRPY2hwQV9TZmVnaDhLSXJpTk5LLV9ydW1jVDdWUGozNkUwZEpOT1NvZF9kWTduTHcwd1RKMHVzOV9xZnY4TkZtdHB3aHlIZnhsM3gyRW54S1psaF91bzNzaUxwR1E5cmp5VW10OU9xMzZDSHl5OFNhUQ?oc=5",
     "first_seen": "2026-12-24 12:47",
     "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBma01LRHhKZ082dTI0VDdacXl1NUFfUHNsbXczWnR2R1ExcmwyQm9iOWt3ZzNrUzFmVzdWNm1UQml0XzkxcHpRdjBvNjZORERqUkR3YjIxZEVpZ0xwMVJpRGtNX0ZpOHR1Z2YzYl9WMk8yMWRFbVF5SjNzNjg?oc=5": {
+    "title": "Thông báo về việc tuyển dụng giảng viên tạo nguồn - Vietnam.vn (Fri, 25 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBma01LRHhKZ082dTI0VDdacXl1NUFfUHNsbXczWnR2R1ExcmwyQm9iOWt3ZzNrUzFmVzdWNm1UQml0XzkxcHpRdjBvNjZORERqUkR3YjIxZEVpZ0xwMVJpRGtNX0ZpOHR1Z2YzYl9WMk8yMWRFbVF5SjNzNjg?oc=5",
+    "first_seen": "2026-12-26 08:53",
+    "baseline": false
    }
   }
  },
@@ -777,12 +783,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 2103 ms: Could not connect to server"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1861 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
-   "msg": "OK – 9 link tuyển dụng"
+   "msg": "OK – 8 link tuyển dụng, 1 mới"
   }
  },
- "last_run": "2026-12-25 17:41"
+ "last_run": "2026-12-26 08:53"
 }
