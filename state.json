@@ -77,6 +77,12 @@
     "url": "https://www.eeas.europa.eu/eeas/vacancies_en?f%5B0%5D=vacancy_site%3AVietnam",
     "first_seen": "2026-12-08 21:04",
     "baseline": true
+   },
+   "https://www.eeas.europa.eu/eeas/vacancies_en?f%5B0%5D=vacancy_site%3AVietnam#Vietnam (24)": {
+    "title": "Vietnam (24)",
+    "url": "https://www.eeas.europa.eu/eeas/vacancies_en?f%5B0%5D=vacancy_site%3AVietnam",
+    "first_seen": "2026-12-29 14:59",
+    "baseline": false
    }
   },
   "nl-embassy": {},
@@ -250,6 +256,12 @@
     "title": "Đồng Tháp tạm dừng tuyển dụng, điều chuyển cán bộ, công chức để rà soát biên chế - VOV.VN (Sun, 06 Dec 2026)",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnNIZEkzVzJtSXRxeU45WEFJeWFPYmktSHJHWERKZTlGUlVDY0ZxNV9COVJfbWliRkpnUHJFR3FCLWduSFZWU1pOeXdUTG9GY1NYV0UxeEF4YnlnSmYtM0Y4WHRpdU02MFJndDlLMHo0a2FPa1J0ekNWZmE4R1I4dG5mYmZnY0U3MzFZam5pREdkSGlqWjkxQzI5ck5IQjdvcDZrSUM3aDBoeExLY3Q4aTlHMzBDekpIaDRr?oc=5",
     "first_seen": "2026-12-18 08:50",
+    "baseline": false
+   },
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNai1ybnZKajhsZXA0NE5xRnY5RHJqaF90aHVUQ2NHLU5jTXZ4YXpkaHVtU0pQLWtadzBCZ1RsNGpZclhTUkd4YU9PbDRGbDUyLWJRMGJpM0x0NFQ2aHh2eGJ5OTVXQ0paSWpSNDhyc0g4NjFZZHRlZnlLbUtxa2R3UmVBYTl2MGFvQmJ2TGpGdlFKNWs2dmtpb1FIYXBoaFo1YjVYZWFvZWlsYS1INGZ0Wm5QOA?oc=5": {
+    "title": "Alice Huang từng đề nghị Jensen Huang tuyển dụng vào bộ phận quan hệ chính phủ? - Báo VietNamNet (Thu, 03 Dec 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNai1ybnZKajhsZXA0NE5xRnY5RHJqaF90aHVUQ2NHLU5jTXZ4YXpkaHVtU0pQLWtadzBCZ1RsNGpZclhTUkd4YU9PbDRGbDUyLWJRMGJpM0x0NFQ2aHh2eGJ5OTVXQ0paSWpSNDhyc0g4NjFZZHRlZnlLbUtxa2R3UmVBYTl2MGFvQmJ2TGpGdlFKNWs2dmtpb1FIYXBoaFo1YjVYZWFvZWlsYS1INGZ0Wm5QOA?oc=5",
+    "first_seen": "2026-12-29 14:59",
     "baseline": false
    }
   },
@@ -697,7 +709,7 @@
   },
   "eu-eeas": {
    "ok": true,
-   "msg": "OK – 1 link tuyển dụng"
+   "msg": "OK – 1 link tuyển dụng, 1 mới"
   },
   "nl-embassy": {
    "ok": true,
@@ -753,7 +765,7 @@
   },
   "gnews-vi": {
    "ok": true,
-   "msg": "OK – 0 link tuyển dụng"
+   "msg": "OK – 1 link tuyển dụng, 1 mới"
   },
   "gnews-en": {
    "ok": true,
@@ -789,12 +801,12 @@
   },
   "uni-ftu": {
    "ok": false,
-   "msg": "lỗi: HTTP 000 curl: (28) Connection timed out after 40002 milliseconds"
+   "msg": "lỗi: HTTP 000 curl: (7) Failed to connect to www.ftu.edu.vn port 443 after 1900 ms: Could not connect to server"
   },
   "gnews-gv": {
    "ok": true,
    "msg": "OK – 8 link tuyển dụng"
   }
  },
- "last_run": "2026-12-29 03:41"
+ "last_run": "2026-12-29 14:59"
 }
